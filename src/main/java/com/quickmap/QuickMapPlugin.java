@@ -20,7 +20,8 @@ import net.runelite.client.plugins.PluginDescriptor;
 @PluginDescriptor(name = QuickMapPlugin.NAME, internalName = "quick-map",
     description = "A fast, intuitive world map",
     tags = {"world", "map", "worldmap", "quick", "fast", "floating", "fullscreen", "search", "find", "location",
-        "place", "icons", "dungeon", "underground", "teleport", "zoom", "atlas", "gielinor", "navigation", "wiki"})
+        "place", "icons", "dungeon", "underground", "teleport", "zoom", "atlas", "gielinor", "navigation", "wiki",
+        "quickmap", "route", "path", "shortest", "quest", "clue", "scroll", "marker", "pin", "landmark", "optimized"})
 public class QuickMapPlugin extends Plugin {
     static final String NAME = "Quick Map";
     @Inject private Client client;

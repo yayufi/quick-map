@@ -68,7 +68,7 @@ class GameIcons {
         return image != null && image.getWidth() > 0 && image.getHeight() > 0 ? image : null;
     }
 
-    /** Fairy rings: the game draws its transport arrow for them; ours, as the game draws its icons. */
+    /** Fairy rings: the game draws its orange transport arrow for them; this is the World Map plugin's teal one. */
     static final BufferedImage FAIRY_RING = ImageUtil.loadImageResource(GameIcons.class, "fairy_ring.png");
 
     /** Null when not loaded yet, or a type we draw ourselves. */

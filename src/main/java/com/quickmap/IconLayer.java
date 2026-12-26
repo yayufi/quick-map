@@ -105,7 +105,7 @@ class IconLayer implements MapView.Overlay, MapView.HitLayer {
             grid.computeIfAbsent(key, k -> new ArrayList<>()).add(icon);
             poiIcons.computeIfAbsent(icon.poi, k -> new ArrayList<>(1)).add(icon);
             if (icon.poi.type == FAIRY_RING && icon.kind != null && icon.kind.startsWith("Fairy ring")) {
-                // Ours, not the game's transport arrow: kept, as the game's is read only for elements not had. Only a
+                // The teal arrow, not the game's: kept, as the game's is read only for elements not had. Only a
                 // ring's own key: two in Zanaris stand on the Transportation key that boats and the like share.
                 GameIcons.ELEMENT_SPRITES.put(icon.element, GameIcons.FAIRY_RING);
             }
