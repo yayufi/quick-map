@@ -1,0 +1,9 @@
+Data in this folder
+
+Created using intellectual property belonging to Jagex Limited under the terms of Jagex's Fan Content Policy.
+This content is not endorsed by or affiliated with Jagex.
+
+Quick Map has none of World Map Plus's map pictures. It draws the map from the files of the player's own game client. Shop, spawn, quest, music, drop table and requirement data come from the Old School RuneScape Wiki, whose text is under
+CC BY-NC-SA 3.0 (non-commercial, share alike, with attribution) and is credited on that basis. Transport, teleport and
+region tables come from Shortest Path and RuneLite (BSD 2-Clause). RuneScape and Old School RuneScape are trademarks of
+Jagex Limited. See NOTICE at the root of the project, and META-INF/NOTICE in the jar, for the full credits and sources.

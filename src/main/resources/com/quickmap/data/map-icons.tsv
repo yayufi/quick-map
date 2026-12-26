@@ -1,0 +1,239 @@
+# From RuneLite 1.13.10's World Map plugin (BSD 2-Clause, see LICENSE-runelite). Built by tools/build_map_tips.py.
+# x y kind name details level [picture]
+3299	3021	Mining site	Mining site	4 Copper, 4 Tin, 3 Iron, 4 Coal		
+3045	10263	Mining site	Mining site	1 Runite		
+3766	3757	Mining site	Mining site	3 Iron		
+2985	3293	Runecrafting altar	Air Altar		1 Runecraft	1
+2982	3514	Runecrafting altar	Mind Altar		2 Runecraft	63
+3185	3165	Runecrafting altar	Water Altar		5 Runecraft	100
+3306	3474	Runecrafting altar	Earth Altar		9 Runecraft	35
+3313	3255	Runecrafting altar	Fire Altar		14 Runecraft	42
+3053	3445	Runecrafting altar	Body Altar		20 Runecraft	14
+2408	4377	Runecrafting altar	Cosmic Altar		27 Runecraft	26
+3060	3591	Runecrafting altar	Chaos Altar		35 Runecraft	21
+2158	3864	Runecrafting altar	Astral Altar		40 Runecraft	9
+2869	3019	Runecrafting altar	Nature Altar		44 Runecraft	69
+2858	3381	Runecrafting altar	Law Altar		54 Runecraft	61
+1860	4639	Runecrafting altar	Death Altar		65 Runecraft	30
+1716	3827	Runecrafting altar	Blood Altar		77 Runecraft	13
+3625	9717	Runecrafting altar	True Blood Altar		77 Runecraft	13
+1814	3856	Runecrafting altar	Soul Altar		90 Runecraft	92
+2446	2825	Runecrafting altar	Wrath Altar		95 Runecraft	106
+3213	3424	Standard spells	Varrock teleport		25 Magic	98
+3164	3478	Standard spells	Varrock GE teleport		25 Magic	98
+3222	3218	Standard spells	Lumbridge teleport		31 Magic	62
+2965	3381	Standard spells	Falador teleport		37 Magic	39
+2757	3477	Standard spells	Camelot teleport		45 Magic	16
+2726	3485	Standard spells	Camelot Bank teleport		45 Magic	16
+1643	3672	Standard spells	Kourend teleport		48 Magic	59
+2664	3306	Standard spells	Ardougne teleport		51 Magic	8
+1681	3133	Standard spells	Civitas illa Fortis teleport		54 Magic	23
+2547	3114	Standard spells	Watchtower teleport		58 Magic	99
+2584	3097	Standard spells	Watchtower Yanille teleport		58 Magic	99
+2891	3678	Standard spells	Trollheim teleport		61 Magic	97
+2796	2791	Standard spells	Ape Atoll teleport		64 Magic	4
+3097	9880	Ancient spells	Paddewwa teleport		54 Magic	73
+3319	3336	Ancient spells	Senntisten teleport		60 Magic	88
+3494	3473	Ancient spells	Kharyrll teleport		66 Magic	57
+3002	3472	Ancient spells	Lassar teleport		72 Magic	60
+2969	3695	Ancient spells	Dareeyak teleport		78 Magic	29
+3157	3667	Ancient spells	Carrallanger teleport		84 Magic	18
+3288	3888	Ancient spells	Annakarl teleport		90 Magic	3
+2977	3872	Ancient spells	Ghorrock teleport		96 Magic	48
+2113	3915	Lunar spells	Moonclan teleport		69 Magic	65
+2468	3246	Lunar spells	Ourania teleport		71 Magic	72
+2546	3755	Lunar spells	Waterbirth teleport		72 Magic	101
+2543	3568	Lunar spells	Barbarian teleport		75 Magic	10
+2636	3167	Lunar spells	Khazard teleport		78 Magic	58
+2612	3391	Lunar spells	Fishing Guild teleport		85 Magic	44
+2802	3449	Lunar spells	Catherby teleport		87 Magic	19
+2973	3939	Lunar spells	Ice Plateau teleport		89 Magic	52
+1632	3838	Arceuus spells	Arceuus Library teleport		6 Magic	6
+3108	3352	Arceuus spells	Draynor Manor teleport		17 Magic	34
+1349	3739	Arceuus spells	Battlefront teleport		23 Magic	12
+2979	3509	Arceuus spells	Mind Altar teleport		28 Magic	64
+3433	3461	Arceuus spells	Salve Graveyard teleport		40 Magic	86
+3548	3528	Arceuus spells	Fenkenstrain's Castle teleport		48 Magic	41
+2500	3291	Arceuus spells	West Ardougne teleport		61 Magic	102
+3797	2866	Arceuus spells	Harmony Island teleport		65 Magic	50
+2978	3763	Arceuus spells	Cemetery teleport		71 Magic	20
+3565	3315	Arceuus spells	Barrows teleport		83 Magic	11
+2770	2703	Arceuus spells	Ape Atoll teleport		90 Magic	5
+2520	3571	Jewellery teleports	Games Necklace - Barbarian Assault			46
+2898	3554	Jewellery teleports	Games Necklace - Burthorpe Games Room			46
+3245	9500	Jewellery teleports	Games Necklace - Tears of Guthix			46
+2967	4384	Jewellery teleports	Games Necklace - Corporeal Beast			46
+1624	3938	Jewellery teleports	Games Necklace - Wintertodt Camp			46
+3315	3235	Jewellery teleports	Ring of Dueling - Emir's Arena			78
+3151	3636	Jewellery teleports	Ring of Dueling - Ferox Enclave			78
+2441	3091	Jewellery teleports	Ring of Dueling - Castle Wars			78
+1793	3107	Jewellery teleports	Ring of Dueling - Fortis Colosseum			78
+2883	3549	Jewellery teleports	Combat Bracelet - Warriors' Guild			24
+3189	3368	Jewellery teleports	Combat Bracelet - Champions' Guild			24
+3053	3487	Jewellery teleports	Combat Bracelet - Edgeville Monastery			24
+2654	3441	Jewellery teleports	Combat Bracelet - Ranging Guild			24
+2613	3390	Jewellery teleports	Skills Necklace - Fishing Guild			89
+3049	9762	Jewellery teleports	Skills Necklace - Mining Guild			89
+2934	3294	Jewellery teleports	Skills Necklace - Crafting Guild			89
+3145	3438	Jewellery teleports	Skills Necklace - Cooking Guild			89
+1662	3505	Jewellery teleports	Skills Necklace - Woodcutting Guild			89
+1249	3717	Jewellery teleports	Skills Necklace - Farming Guild			89
+3087	3496	Jewellery teleports	Amulet of Glory - Edgeville			2
+2918	3176	Jewellery teleports	Amulet of Glory - Karamja			2
+3105	3251	Jewellery teleports	Amulet of Glory - Draynor Village			2
+3293	3163	Jewellery teleports	Amulet of Glory - Al-Kharid			2
+2535	3862	Jewellery teleports	Ring of Wealth - Miscellania			81
+3162	3480	Jewellery teleports	Ring of Wealth - Grand Exchange			81
+2995	3375	Jewellery teleports	Ring of Wealth - Falador Park			81
+2831	10165	Jewellery teleports	Ring of Wealth - Dondakan			81
+3423	3536	Jewellery teleports	Slayer Ring - Slayer Tower			91
+2800	9998	Jewellery teleports	Slayer Ring - Fremennik Slayer Dungeon			91
+2800	3615	Jewellery teleports	Slayer Ring - Fremennik Slayer Dungeon (inside)			91
+3187	4601	Jewellery teleports	Slayer Ring - Tarn's Lair			91
+2433	3421	Jewellery teleports	Slayer Ring - Stronghold Slayer Cave			91
+2028	4638	Jewellery teleports	Slayer Ring - Dark Beasts			91
+2773	8633	Jewellery teleports	Slayer Ring - Wyrmscraig Cavern			91
+2533	2206	Jewellery teleports	Slayer Ring - Wyrmscraig Cavern (inside)			91
+3339	3445	Jewellery teleports	Digsite Pendant - Digsite			32
+3763	3869	Jewellery teleports	Digsite Pendant - House on the Hill			32
+3547	10456	Jewellery teleports	Digsite Pendant - Lithkren			32
+3114	3181	Jewellery teleports	Necklace of Passage - Wizards' Tower			70
+2431	3348	Jewellery teleports	Necklace of Passage - Jorral's Outpost			70
+3406	3157	Jewellery teleports	Necklace of Passage - Desert eagle station of the eagle transport system			70
+2591	2221	Jewellery teleports	Necklace of Passage - Wyrmscraig			70
+3234	3637	Jewellery teleports	Burning Amulet - Chaos Temple (lvl 15)			15
+3038	3651	Jewellery teleports	Burning Amulet - Bandit Camp (lvl 17)			15
+3028	3840	Jewellery teleports	Burning Amulet - Lava Maze (lvl 41)			15
+1425	2995	Jewellery teleports	Pendant of Ates - North Aldarin			74
+1490	3284	Jewellery teleports	Pendant of Ates - The Darkfrost			74
+1459	3137	Jewellery teleports	Pendant of Ates - Ralos' Rise			74
+1666	3223	Jewellery teleports	Pendant of Ates - Twilight Temple			74
+1366	3086	Jewellery teleports	Pendant of Ates - Kastori			74
+1364	3277	Jewellery teleports	Pendant of Ates - Nemus Retreat			74
+3174	9898	Jewellery teleports	Giantsoul Amulet - Bryophyta's Lair			49
+3096	9833	Jewellery teleports	Giantsoul Amulet - Obor's Lair			49
+2952	9574	Jewellery teleports	Giantsoul Amulet - Branda and Eldric's Lair			49
+3259	3276	Jewellery teleports	Cowbell Amulet - Cow field			27
+3060	2974	Jewellery teleports	Sailors' Amulet - The Pandemonium			85
+1889	3292	Jewellery teleports	Sailors' Amulet - Port Roberts			85
+2797	2521	Jewellery teleports	Sailors' Amulet - Red Rock			85
+1943	2758	Jewellery teleports	Sailors' Amulet - Deepfin Point			85
+1576	3528	Other teleports	Xeric's Talisman - Xeric's Lookout			107
+1754	3564	Other teleports	Xeric's Talisman - Xeric's Glade			107
+1504	3819	Other teleports	Xeric's Talisman - Xeric's Inferno			107
+1641	3670	Other teleports	Xeric's Talisman - Xeric's Heart			107
+1254	3559	Other teleports	Xeric's Talisman - Xeric's Honour			107
+3081	3421	Other teleports	Skull Sceptre - Stronghold of Security			90
+2458	2851	Other teleports	Mythical Cape - Myth's Guild			68
+3660	3522	Other teleports	Ectophial - Ectofuntus			36
+3202	3357	Other teleports	Chronicle - Champions' Guild			22
+2465	3495	Other teleports	Royal Seed Pod - Grand Tree			83
+2664	3643	Other teleports	Enchanted Lyre - Rellekka			37
+2550	3756	Other teleports	Enchanted Lyre - Waterbirth Island			37
+2336	3801	Other teleports	Enchanted Lyre - Neitiznot			37
+2409	3809	Other teleports	Enchanted Lyre - Jatizso			37
+2846	3940	Other teleports	Icy Basalt - Weiss			53
+2838	3693	Other teleports	Stony Basalt - Troll Stronghold (with 73 Agility)			93
+2844	3693	Other teleports	Stony Basalt - Troll Stronghold			93
+1713	3612	Other teleports	Kharedst's Memoirs - Lunch by the Lancalliums (Hosidius)			56
+1802	3748	Other teleports	Kharedst's Memoirs - The Fisher's Flute (Piscarilius)			56
+1478	3576	Other teleports	Kharedst's Memoirs - History and Hearsay (Shayzien)			56
+1544	3762	Other teleports	Kharedst's Memoirs - Jewelry of Jubilation (Lovakengj)			56
+1680	3746	Other teleports	Kharedst's Memoirs - A Dark Disposition (Arceuus)			56
+3288	2795	Other teleports	Pharaoh's Sceptre - Jalsavrah (Pyramid Plunder)			75
+3341	2827	Other teleports	Pharaoh's Sceptre - Jaleustrophos (Agility Pyramid)			75
+3232	2897	Other teleports	Pharaoh's Sceptre - Jaldraocht (Desert Treasure Pyramid)			75
+3313	2720	Other teleports	Pharaoh's Sceptre - Jaltevas (Necropolis Obelisk)			75
+3190	2923	Other teleports	Camulet - Enakhra's Temple			17
+2330	3172	Other teleports	Teleport crystal - Lletya			95
+3264	6065	Other teleports	Teleport crystal - Prifddinas			95
+3649	3230	Other teleports	Drakan's medallion - Ver Sinhaza			33
+3592	3337	Other teleports	Drakan's medallion - Darkmeyer			33
+3808	9700	Other teleports	Drakan's medallion - Slepe			33
+3557	3358	Other teleports	Drakan's medallion - Castle Drakan			33
+2981	3276	Other teleports	Ring of the elements - Air Altar			80
+3166	3158	Other teleports	Ring of the elements - Water Altar			80
+3288	3468	Other teleports	Ring of the elements - Earth Altar			80
+3315	3278	Other teleports	Ring of the elements - Fire Altar			80
+2588	6435	Other teleports	Ring of shadows - Lassar Undercity			79
+1175	3422	Other teleports	Ring of shadows - The Stranglewood			79
+3156	3620	Other teleports	Obelisk - 13			71
+3227	3667	Other teleports	Obelisk - 19			71
+3035	3732	Other teleports	Obelisk - 27			71
+3106	3794	Other teleports	Obelisk - 35			71
+2980	3866	Other teleports	Obelisk - 44			71
+3307	3916	Other teleports	Obelisk - 50			71
+3348	3783	Other teleports	Wilderness crabs teleport			104
+3141	3796	Other teleports	Canoe (No departure) - 35			96
+2606	3222	Other teleports	Ardougne Cloak - Monastery			7
+2673	3375	Other teleports	Ardougne Cloak - Farm			7
+3052	3292	Other teleports	Explorer's Ring			38
+2827	2997	Other teleports	Karamja Gloves - Gem Mine (Underground)			55
+2870	2981	Other teleports	Karamja Gloves - Duradel			55
+3425	2928	Other teleports	Desert Amulet - Nardah			31
+3322	3122	Other teleports	Desert Amulet - Kalphite Cave			31
+3654	3516	Other teleports	Morytania Legs - Slime Pit (Underground)			66
+3482	3231	Other teleports	Morytania Legs - Burgh de Rott			66
+2640	3675	Other teleports	Fremennik Sea Boots			45
+2729	3411	Other teleports	Kandarin Headgear			54
+3377	3891	Other teleports	Wilderness Sword			105
+2329	3685	Other teleports	Western Banner			103
+1311	3795	Other teleports	Rada's Blessing			77
+1553	3454	Other teleports	Rada's Blessing			77
+2898	3709	Other teleports	Ghommal's Hilt - God Wars Dungeon			47
+2554	5130	Other teleports	Ghommal's Hilt - Mor Ul Rek			47
+3324	3412	Teleport scrolls	Digsite Teleport			87
+2193	3257	Teleport scrolls	Iorwerth Camp Teleport			87
+2542	2925	Teleport scrolls	Feldip Hills Teleport			87
+3303	3487	Teleport scrolls	Lumberyard Teleport			87
+2093	3912	Teleport scrolls	Lunar Isle Teleport			87
+3489	3288	Teleport scrolls	Mort'ton			87
+3701	2996	Teleport scrolls	Mos Le'Harmless Teleport			87
+3421	2917	Teleport scrolls	Nardah Teleport			87
+2657	2660	Teleport scrolls	Pest Control Teleport			87
+2339	3648	Teleport scrolls	Piscatoris Teleport			87
+2788	3066	Teleport scrolls	Tai Bwo Wannai Teleport			87
+2197	3056	Teleport scrolls	Zul-Andra Teleport			87
+2686	9882	Teleport scrolls	Key Master Teleport			87
+3127	3833	Teleport scrolls	Revenant Cave Teleport			87
+1645	3579	Teleport scrolls	Watson Teleport			87
+3658	3403	Teleport scrolls	Spider cave teleport			87
+1641	2921	Teleport scrolls	Colossal Wyrm Teleport			87
+1311	9882	Teleport scrolls	Chasm of Fire teleport			87
+2543	2216	Teleport scrolls	Ardeaglais teleport			87
+2574	3324	Other teleports	Achievement Cape - Two-pints			0
+3300	3121	Other teleports	Achievement Cape - Jarr			0
+2977	3345	Other teleports	Achievement Cape - Sir Rebral			0
+2659	3627	Other teleports	Achievement Cape - Thorodin			0
+2744	3444	Other teleports	Achievement Cape - Flax Keeper			0
+2810	3191	Other teleports	Achievement Cape - Pirate Jackie the Fruit			0
+2861	2995	Other teleports	Achievement Cape - Kaleb Paramaya			0
+2795	2945	Other teleports	Achievement Cape - Jungle forester			0
+2455	5133	Other teleports	Achievement Cape - TzHaar-Mej			0
+1647	3666	Other teleports	Achievement Cape - Elise			0
+3239	3220	Other teleports	Achievement Cape - Hatius Cosaintus			0
+3465	3477	Other teleports	Achievement Cape - Le-sabrè			0
+3224	3414	Other teleports	Achievement Cape - Toby			0
+3122	3516	Other teleports	Achievement Cape - Lesser Fanatic			0
+2467	3459	Other teleports	Achievement Cape - Elder Gnome child			0
+3097	3226	Other teleports	Achievement Cape - Twiggy O'Korn			0
+2954	3224	Other teleports	Construction Cape - Rimmington			25
+2894	3465	Other teleports	Construction Cape - Taverley			25
+3340	3004	Other teleports	Construction Cape - Pollnivneach			25
+1744	3517	Other teleports	Construction Cape - Hosidius			25
+2670	3632	Other teleports	Construction Cape - Rellekka			25
+1422	2966	Other teleports	Construction Cape - Aldarin			25
+2758	3178	Other teleports	Construction Cape - Brimhaven			25
+2544	3095	Other teleports	Construction Cape - Yanille			25
+3239	6076	Other teleports	Construction Cape - Prifddinas			25
+2931	3286	Other teleports	Crafting Cape			28
+1248	3725	Other teleports	Farming Cape			40
+2604	3401	Other teleports	Fishing Cape - Fishing Guild			43
+2504	3484	Other teleports	Fishing Cape - Otto's Grotto			43
+2556	2916	Other teleports	Hunter Cape - Carnivorous Chinchompa Area			51
+3144	3772	Other teleports	Hunter Cape - Black Chinchompa Area			51
+1558	3046	Other teleports	Hunter Cape - Hunter Guild			51
+3048	2972	Other teleports	Sailing Cape - The Pandemonium			84
+2865	3546	Other teleports	Strength Cape			94
+2729	3348	Other teleports	Quest Cape			76
+2689	3547	Other teleports	Music Cape - Falo the Bard			67
