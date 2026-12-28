@@ -174,20 +174,11 @@ class AtlasService {
             index.activate();
             screen.view.setMapUnavailable(false);
             updateIcons(started, index.data);
-            readRunes(started, List.copyOf(index.data.icons));
             screen.setData(index.maps, index.data);
             if (pendingPlayer != null) {
                 screen.view.setPlayer(pendingPlayer, MapContext.resolve(index.maps, pendingPlayer, pendingContext));
             }
         });
-    }
-
-    /** The runes of the teleport spells, once the game has its data. */
-    private void readRunes(int started, List<MapData.Icon> icons) {
-        whenGameLoaded(started, () -> {
-            SpellRunes.read(client, icons);
-            return true;
-        }, () -> { });
     }
 
     /** Reindex after a batch of scenery adds icons. Never reset zoom or move the player when one arrives. */

@@ -501,7 +501,7 @@ class MapView extends JComponent {
         for (var m : marks) {
             var lines = markNames.computeIfAbsent(m.poi, MapView::labelLines);
             var at = labelAt(m.poi);
-            var box = labelBox(metrics, lines, m.poi.runes, at.getX(), at.getY(), m.y, false);
+            var box = labelBox(metrics, lines, at.getX(), at.getY(), m.y, false);
             if (taken.stream().anyMatch(box::intersects)) continue;
             taken.add(box);
             nameBoxes.put(m.poi, box);
@@ -1815,7 +1815,7 @@ class MapView extends JComponent {
         var lines = labelLines(poi);
         if (wiki) lines.add(1, "Click to open the wiki");
         boolean locked = !poi.needs.isEmpty() && unlocks != null && !unlocks.usable(poi.needs);
-        paintLabel(g, lines, poi.runes, poi.type.color, locked, x, y, middle, back != null);
+        paintLabel(g, lines, poi.type.color, locked, x, y, middle, back != null);
         if (back != null) {
             g.setTransform(back);
         }
@@ -1840,13 +1840,13 @@ class MapView extends JComponent {
 
     /**
      * A name box under an icon, or above it where the view ends or a button is. {@code locked} marks the last line as a level not
-     * reached yet, {@code runes} go in a row of their own under it, and {@code middle} is the icon's own height on screen.
+     * reached yet, and {@code middle} is the icon's own height on screen.
      */
-    void paintLabel(Graphics2D g, List<String> lines, int[] runes, Color edge, boolean locked, double x, double y,
-        double middle, boolean turned) {
+    void paintLabel(Graphics2D g, List<String> lines, Color edge, boolean locked, double x, double y, double middle,
+        boolean turned) {
         g.setFont(LABEL_FONT);
         var metrics = g.getFontMetrics();
-        var bounds = labelBox(metrics, lines, runes, x, y, middle, turned);
+        var bounds = labelBox(metrics, lines, x, y, middle, turned);
         double left = bounds.getX();
         var box = new RoundRectangle2D.Double(left, bounds.getY(), bounds.getWidth(), bounds.getHeight(), 8, 8);
         g.setColor(LABEL_BACKGROUND);
@@ -1860,17 +1860,11 @@ class MapView extends JComponent {
             text(g, lines.get(i), left + 5, line);
             line += metrics.getHeight();
         }
-        g.setColor(LABEL_DETAIL);
-        SpellRunes.paint(g, runes, left + 5, line - metrics.getAscent(), RUNE_ROW);
     }
 
-    /** The height of the row of runes in a name box. */
-    private static final int RUNE_ROW = SpellRunes.SIZE + 4;
-
-    private Rectangle2D labelBox(FontMetrics metrics, List<String> lines, int[] runes, double x, double y, double middle,
-        boolean turned) {
-        int width = max(SpellRunes.width(metrics, runes), lines.stream().mapToInt(metrics::stringWidth).max().orElse(0));
-        int height = metrics.getHeight() * lines.size() + 4 + (runes.length == 0 ? 0 : RUNE_ROW);
+    private Rectangle2D labelBox(FontMetrics metrics, List<String> lines, double x, double y, double middle, boolean turned) {
+        int width = lines.stream().mapToInt(metrics::stringWidth).max().orElse(0);
+        int height = metrics.getHeight() * lines.size() + 4;
         double left = turned ? x - width / 2.0 - 5 : labelLeft(x, width, getWidth());
         var below = new Rectangle2D.Double(left, y, width + 10, height);
         if (turned || middle >= getHeight()) return below;
@@ -1923,7 +1917,7 @@ class MapView extends JComponent {
                         .map(line -> Text.removeTags(line).trim()).filter(line -> !line.isEmpty())
                         .collect(Collectors.toList());
                     if (!lines.isEmpty()) {
-                        paintLabel(over, lines, new int[0], GAME_ICON.color, false, x, shape.getMaxY() + 5, y, false);
+                        paintLabel(over, lines, GAME_ICON.color, false, x, shape.getMaxY() + 5, y, false);
                     }
                 };
                 painted.add(pin);
