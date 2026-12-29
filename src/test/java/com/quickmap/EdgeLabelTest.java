@@ -70,7 +70,8 @@ public class EdgeLabelTest {
                 for (var lines : List.of(List.of("Bank"), List.of("Bank", "Click to open the wiki"))) {
                     for (int middle = 40; middle < H; middle++) {
                         int y = middle;
-                        var bounds = drawn(g -> screen.view.paintLabel(g, lines, Color.WHITE, false, 250, y + 16, y, false));
+                        var bounds = drawn(g -> screen.view.paintLabel(g, lines, new int[0],
+                            Color.WHITE, false, 250, y + 16, y, false));
                         assertTrue(y + " " + bounds, bounds.y >= 0 && bounds.getMaxY() <= H + 1);
                     }
                 }
@@ -92,7 +93,8 @@ public class EdgeLabelTest {
                 int flipped = 0;
                 for (int middle = 60; middle < H; middle++) {
                     int y = middle;
-                    var bounds = drawn(g -> screen.view.paintLabel(g, List.of("Bank: Lumbridge Castle"), Color.WHITE, false,
+                    var bounds = drawn(g -> screen.view.paintLabel(g, List.of("Bank: Lumbridge Castle"), new int[0],
+                        Color.WHITE, false,
                         W - 58, y + 16, y, false));
                     if (buttons.stream().anyMatch(button -> button.contains(W - 58, y))) continue;
                     for (var button : buttons) assertFalse(y + " " + bounds + button, bounds.intersects(button));

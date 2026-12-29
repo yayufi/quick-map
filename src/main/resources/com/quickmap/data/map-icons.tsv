@@ -1,5 +1,5 @@
 # From RuneLite 1.13.10's World Map plugin (BSD 2-Clause, see LICENSE-runelite). Built by tools/build_map_tips.py.
-# x y kind name details level [picture]
+# x y kind name details level [picture] [runes: item count ...]
 3299	3021	Mining site	Mining site	4 Copper, 4 Tin, 3 Iron, 4 Coal		
 3045	10263	Mining site	Mining site	1 Runite		
 3766	3757	Mining site	Mining site	3 Iron		
@@ -19,46 +19,46 @@
 3625	9717	Runecrafting altar	True Blood Altar		77 Runecraft	13
 1814	3856	Runecrafting altar	Soul Altar		90 Runecraft	92
 2446	2825	Runecrafting altar	Wrath Altar		95 Runecraft	106
-3213	3424	Standard spells	Varrock teleport		25 Magic	98
-3164	3478	Standard spells	Varrock GE teleport		25 Magic	98
-3222	3218	Standard spells	Lumbridge teleport		31 Magic	62
-2965	3381	Standard spells	Falador teleport		37 Magic	39
-2757	3477	Standard spells	Camelot teleport		45 Magic	16
-2726	3485	Standard spells	Camelot Bank teleport		45 Magic	16
-1643	3672	Standard spells	Kourend teleport		48 Magic	59
-2664	3306	Standard spells	Ardougne teleport		51 Magic	8
-1681	3133	Standard spells	Civitas illa Fortis teleport		54 Magic	23
-2547	3114	Standard spells	Watchtower teleport		58 Magic	99
-2584	3097	Standard spells	Watchtower Yanille teleport		58 Magic	99
-2891	3678	Standard spells	Trollheim teleport		61 Magic	97
-2796	2791	Standard spells	Ape Atoll teleport		64 Magic	4
-3097	9880	Ancient spells	Paddewwa teleport		54 Magic	73
-3319	3336	Ancient spells	Senntisten teleport		60 Magic	88
-3494	3473	Ancient spells	Kharyrll teleport		66 Magic	57
-3002	3472	Ancient spells	Lassar teleport		72 Magic	60
-2969	3695	Ancient spells	Dareeyak teleport		78 Magic	29
-3157	3667	Ancient spells	Carrallanger teleport		84 Magic	18
-3288	3888	Ancient spells	Annakarl teleport		90 Magic	3
-2977	3872	Ancient spells	Ghorrock teleport		96 Magic	48
-2113	3915	Lunar spells	Moonclan teleport		69 Magic	65
-2468	3246	Lunar spells	Ourania teleport		71 Magic	72
-2546	3755	Lunar spells	Waterbirth teleport		72 Magic	101
-2543	3568	Lunar spells	Barbarian teleport		75 Magic	10
-2636	3167	Lunar spells	Khazard teleport		78 Magic	58
-2612	3391	Lunar spells	Fishing Guild teleport		85 Magic	44
-2802	3449	Lunar spells	Catherby teleport		87 Magic	19
-2973	3939	Lunar spells	Ice Plateau teleport		89 Magic	52
-1632	3838	Arceuus spells	Arceuus Library teleport		6 Magic	6
-3108	3352	Arceuus spells	Draynor Manor teleport		17 Magic	34
-1349	3739	Arceuus spells	Battlefront teleport		23 Magic	12
-2979	3509	Arceuus spells	Mind Altar teleport		28 Magic	64
-3433	3461	Arceuus spells	Salve Graveyard teleport		40 Magic	86
-3548	3528	Arceuus spells	Fenkenstrain's Castle teleport		48 Magic	41
-2500	3291	Arceuus spells	West Ardougne teleport		61 Magic	102
-3797	2866	Arceuus spells	Harmony Island teleport		65 Magic	50
-2978	3763	Arceuus spells	Cemetery teleport		71 Magic	20
-3565	3315	Arceuus spells	Barrows teleport		83 Magic	11
-2770	2703	Arceuus spells	Ape Atoll teleport		90 Magic	5
+3213	3424	Standard spells	Varrock teleport		25 Magic	98	563 1 556 3 554 1
+3164	3478	Standard spells	Varrock GE teleport		25 Magic	98	563 1 556 3 554 1
+3222	3218	Standard spells	Lumbridge teleport		31 Magic	62	563 1 556 3 557 1
+2965	3381	Standard spells	Falador teleport		37 Magic	39	563 1 556 3 555 1
+2757	3477	Standard spells	Camelot teleport		45 Magic	16	563 1 556 5
+2726	3485	Standard spells	Camelot Bank teleport		45 Magic	16	563 1 556 5
+1643	3672	Standard spells	Kourend teleport		48 Magic	59	563 2 555 1 554 1
+2664	3306	Standard spells	Ardougne teleport		51 Magic	8	563 2 555 2
+1681	3133	Standard spells	Civitas illa Fortis teleport		54 Magic	23	563 2 557 1 554 1
+2547	3114	Standard spells	Watchtower teleport		58 Magic	99	563 2 557 2
+2584	3097	Standard spells	Watchtower Yanille teleport		58 Magic	99	563 2 557 2
+2891	3678	Standard spells	Trollheim teleport		61 Magic	97	563 2 554 2
+2796	2791	Standard spells	Ape Atoll teleport		64 Magic	4	563 2 555 2 554 2 1963 1
+3097	9880	Ancient spells	Paddewwa teleport		54 Magic	73	563 2 556 1 554 1
+3319	3336	Ancient spells	Senntisten teleport		60 Magic	88	563 2 566 1
+3494	3473	Ancient spells	Kharyrll teleport		66 Magic	57	563 2 565 1
+3002	3472	Ancient spells	Lassar teleport		72 Magic	60	563 2 555 4
+2969	3695	Ancient spells	Dareeyak teleport		78 Magic	29	563 2 556 2 554 3
+3157	3667	Ancient spells	Carrallanger teleport		84 Magic	18	563 2 566 2
+3288	3888	Ancient spells	Annakarl teleport		90 Magic	3	563 2 565 2
+2977	3872	Ancient spells	Ghorrock teleport		96 Magic	48	563 2 555 8
+2113	3915	Lunar spells	Moonclan teleport		69 Magic	65	563 1 9075 2 557 2
+2468	3246	Lunar spells	Ourania teleport		71 Magic	72	563 1 9075 2 557 6
+2546	3755	Lunar spells	Waterbirth teleport		72 Magic	101	563 1 9075 2 555 1
+2543	3568	Lunar spells	Barbarian teleport		75 Magic	10	563 2 9075 2 554 3
+2636	3167	Lunar spells	Khazard teleport		78 Magic	58	563 2 9075 2 555 4
+2612	3391	Lunar spells	Fishing Guild teleport		85 Magic	44	563 3 9075 3 555 10
+2802	3449	Lunar spells	Catherby teleport		87 Magic	19	563 3 9075 3 555 10
+2973	3939	Lunar spells	Ice Plateau teleport		89 Magic	52	563 3 9075 3 555 8
+1632	3838	Arceuus spells	Arceuus Library teleport		6 Magic	6	563 1 557 2
+3108	3352	Arceuus spells	Draynor Manor teleport		17 Magic	34	563 1 555 1 557 1
+1349	3739	Arceuus spells	Battlefront teleport		23 Magic	12	563 1 557 1 554 1
+2979	3509	Arceuus spells	Mind Altar teleport		28 Magic	64	563 1 558 2
+3433	3461	Arceuus spells	Salve Graveyard teleport		40 Magic	86	563 1 566 2
+3548	3528	Arceuus spells	Fenkenstrain's Castle teleport		48 Magic	41	563 1 566 1 557 1
+2500	3291	Arceuus spells	West Ardougne teleport		61 Magic	102	563 2 566 2
+3797	2866	Arceuus spells	Harmony Island teleport		65 Magic	50	563 1 566 1 561 1
+2978	3763	Arceuus spells	Cemetery teleport		71 Magic	20	563 1 566 1 565 1
+3565	3315	Arceuus spells	Barrows teleport		83 Magic	11	563 2 566 2 565 1
+2770	2703	Arceuus spells	Ape Atoll teleport		90 Magic	5	563 2 566 2 565 2
 2520	3571	Jewellery teleports	Games Necklace - Barbarian Assault			46
 2898	3554	Jewellery teleports	Games Necklace - Burthorpe Games Room			46
 3245	9500	Jewellery teleports	Games Necklace - Tears of Guthix			46

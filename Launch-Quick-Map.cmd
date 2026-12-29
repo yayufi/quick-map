@@ -19,7 +19,7 @@ if errorlevel 1 (
   exit /b 1
 )
 :java_ready
-echo Quick Map 1.0.1 - development client
+echo Quick Map 1.0.2 - development client
 echo Set Map hotkey, or left-click the globe beside the minimap, to open the map.
 echo It opens above the chat and beside the minimap and inventory.
 echo Click the bottom-right corner icon for fullscreen. Press Esc or X to close.

@@ -27,7 +27,7 @@ import static org.junit.Assert.*;
 public class MapTipsTest {
     private static final WorldPoint ARDOUGNE = new WorldPoint(2723, 3304, 0), PLATFORM = new WorldPoint(2780, 3271, 0);
 
-    private static LocalMapIndex index() {
+    static LocalMapIndex index() {
         // The whole surface, with every region where it is in the world.
         var surface = new ArrayList<int[]>();
         for (int x = 15; x < 64; x++) for (int y = 31; y < 65; y++) surface.add(new int[]{x, y, x, y});
@@ -44,7 +44,7 @@ public class MapTipsTest {
         return index.data.icons.stream().filter(i -> point.equals(i.drawn)).findFirst().orElseThrow();
     }
 
-    private static List<MapData.Icon> kind(LocalMapIndex index, String kind) {
+    static List<MapData.Icon> kind(LocalMapIndex index, String kind) {
         return index.data.icons.stream().filter(i -> kind.equals(i.toggle)).collect(Collectors.toList());
     }
 

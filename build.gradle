@@ -11,7 +11,7 @@ repositories {
 }
 
 group = 'com.quickmap'
-version = '1.0.1'
+version = '1.0.2'
 def runeLiteVersion = findProperty('runeLiteVersion') ?: 'latest.release'
 
 dependencies {

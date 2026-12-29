@@ -4,6 +4,7 @@ import java.awt.image.BufferedImage;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -31,9 +32,11 @@ final class MapTips {
         final WorldPoint target;
         /** One of our own pictures, or -1. */
         final int element;
+        /** What a teleport spell takes, as item, count, item, count. */
+        final int[] runes;
 
         private Tip(int category, String x, String y, String name, String detail, String level, String target,
-            String picture) {
+            String picture, String runes) {
             this.category = category;
             this.x = Integer.parseInt(x);
             this.y = Integer.parseInt(y);
@@ -43,6 +46,7 @@ final class MapTips {
             String[] to = target.split(" ");
             this.target = to.length < 2 ? null : new WorldPoint(Integer.parseInt(to[0]), Integer.parseInt(to[1]), 0);
             element = picture.isEmpty() ? -1 : PICTURES + Integer.parseInt(picture);
+            this.runes = runes.isEmpty() ? new int[0] : Arrays.stream(runes.split(" ")).mapToInt(Integer::parseInt).toArray();
         }
     }
 
@@ -52,7 +56,7 @@ final class MapTips {
     MapTips() {
         read("map-tips.tsv", row -> {
             int map = Integer.parseInt(row[0]);
-            var tip = new Tip(Integer.parseInt(row[3]), row[1], row[2], row[4], row[5], row[6], row[7], row[8]);
+            var tip = new Tip(Integer.parseInt(row[3]), row[1], row[2], row[4], row[5], row[6], row[7], row[8], "");
             if (map < 0) loose.add(tip);
             else landmarks.put(List.of(map, tip.x, tip.y, tip.category), tip);
         });
@@ -77,7 +81,8 @@ final class MapTips {
 
     /** Icons that the game's map doesn't have, each with its kind. */
     static void icons(BiConsumer<String, Tip> each) {
-        read("map-icons.tsv", row -> each.accept(row[2], new Tip(-1, row[0], row[1], row[3], row[4], row[5], "", row[6])));
+        read("map-icons.tsv", row -> each.accept(row[2], new Tip(-1, row[0], row[1], row[3], row[4], row[5], "", row[6],
+            row.length > 7 ? row[7] : "")));
     }
 
     private static void read(String file, Consumer<String[]> row) {

@@ -42,6 +42,9 @@ class Poi {
     /** The game's picture the map draws it with: an item's id, a sprite's as {@code ~id}; 0 none (its type's icon). */
     int picture;
 
+    /** What a teleport spell takes, as item, count, item, count ({@link SpellRunes}). */
+    int[] runes = {};
+
     /** The kind that the key and the filters know it by: a teleport's group ("Amulet of glory"), else its type's name. */
     String toggle() {
         return type == PoiType.TELEPORT && group != null ? group : type.displayName;

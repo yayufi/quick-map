@@ -1,6 +1,6 @@
 # Third-party notices
 
-## Quick Map 1.0.1
+## Quick Map 1.0.2
 
 Quick Map adapts the renderer, tile cache, map catalogue and transforms in [World Map Plus](https://github.com/KingKj52/world-map-plus/tree/76908ed45f5e619fd5f1dd44f00c7f0c69404cb6) by KingKj52, copyright 2026. See LICENSE-World-Map-Plus.txt and NOTICE-World-Map-Plus.txt in this directory, and com/quickmap/plus/DATA-LICENCE.txt in the JAR. These original notices describe upstream packaging. Quick Map includes none of its map pictures and never contacts the map host. It takes the list of maps and places from maps.json, version 2026-08-12_a.
 
@@ -10,7 +10,7 @@ The compact landmark index derives from World Map Plus things.json and the game 
 
 [Shortest Path](https://github.com/Skretzo/shortest-path) by Skretzo is a separate optional plugin. Quick Map uses RuneLite messages to request routes. Quick Map includes no Shortest Path binary or routing engine. The supplementary entrance table adapts 76 physical transport locations from [Shortest Path transport data](https://github.com/Skretzo/shortest-path/blob/3db1ae8cfb91b4a4eea0dfa1eee48df3eb10b6f9/src/main/resources/transports/transports.tsv) under the included LICENSE-shortest-path. The table is used only for navigating between map views. The source project records the row selections and coordinate conversions under tools/maps.
 
-The names, levels and destinations on the icons (`data/map-tips.tsv`), the teleport, altar and rooftop course icons (`data/map-icons.tsv`) and their pictures (`teleports.png`), and the fairy rings' (`fairy_ring.png`), come from the World Map plugin in [RuneLite](https://github.com/runelite/runelite) 1.13.10, under the included LICENSE-runelite. The source project makes them with tools/DumpWorldMapPlugin.java and tools/build_map_tips.py.
+The names, levels and destinations on the icons (`data/map-tips.tsv`), the teleport, altar and rooftop course icons (`data/map-icons.tsv`) and their pictures (`teleports.png`), and the fairy rings' (`fairy_ring.png`), come from the World Map plugin in [RuneLite](https://github.com/runelite/runelite) 1.13.10, under the included LICENSE-runelite. The source project makes them with tools/DumpWorldMapPlugin.java and tools/build_map_tips.py. The runes of the teleport spells there are the game's own.
 
 ## Earlier credits
 

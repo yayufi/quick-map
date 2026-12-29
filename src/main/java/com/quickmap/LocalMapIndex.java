@@ -732,6 +732,7 @@ final class LocalMapIndex {
         icon.group = type.layer;
         // Teleports are named after places, so they would only push those down in the search.
         add(icon, type, tip.name, tip.needs, null, tip.detail, type != PoiType.TELEPORT);
+        icon.poi.runes = tip.runes;
     }
 
     private void add(MapData.Icon icon, PoiType type, String name, Needs needs, Poi.Link exit, String detail,
