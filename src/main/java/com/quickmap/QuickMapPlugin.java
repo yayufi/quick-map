@@ -18,7 +18,7 @@ import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
 
 @PluginDescriptor(name = QuickMapPlugin.NAME, internalName = "quick-map",
-    description = "A fast, intuitive world map",
+    description = "Improved, faster world map",
     tags = {"world", "map", "worldmap", "quick", "fast", "floating", "fullscreen", "search", "find", "location",
         "place", "icons", "dungeon", "underground", "teleport", "zoom", "atlas", "gielinor", "navigation", "wiki",
         "quickmap", "route", "path", "shortest", "marker", "pin", "landmark"})

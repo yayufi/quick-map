@@ -1,8 +1,8 @@
 # <img src="icon.png" alt="" width="48" height="32"> Quick Map
 
-**A fast, intuitive world map.** (Seriously, try it out. It's the fastest, cleanest map out there.)
+**Improved, faster world map.**
 
-**Future-proof.** It draws the map straight from the map files already in the game, so new areas and icons show up the day they come out.
+Draws the map straight from the game, so new areas show up on day one.
 
 <p><img src="docs/Map.png" alt="Quick Map open in the game on Catherby, with a Shortest Path route from you to the red flag" width="820"></p>
 
