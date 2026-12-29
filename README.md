@@ -34,9 +34,11 @@ Works with native OSRS functions, including the default **Wiki button** to searc
 
 <br>
 
-## Feedback
+## Feedback and support
 
 Found a bug or have an idea? Message **yayufi** on Discord or **Yayufi** in game.
+
+Enjoying Quick Map? [Support the project](https://ko-fi.com/yayufi).
 
 <details>
 <summary>Build and run locally</summary>
