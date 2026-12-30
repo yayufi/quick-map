@@ -1,10 +1,11 @@
 # <img src="icon.png" alt="" width="48" height="32"> Quick Map
 
-**Improved, faster world map.**
+Improved, faster world map.
 
-Draws the map straight from the game, so new areas show up on day one.
+<p><img src="docs/Map.png" alt="Quick Map open in the game on Catherby, with a Shortest Path route from you to the red flag" width="820"><br>
+<em>Draws the map straight from the game, so new areas show up on day one.</em></p>
 
-<p><img src="docs/Map.png" alt="Quick Map open in the game on Catherby, with a Shortest Path route from you to the red flag" width="820"></p>
+[Patch notes](#patch-notes)
 
 <br>
 
@@ -14,6 +15,7 @@ Draws the map straight from the game, so new areas show up on day one.
 
 <p><img src="docs/Banks.png" alt="The whole world map with every bank ringed and named, and the list of icons open on the left" width="765"></p>
 
+<br>
 <br>
 
 ## Intuitive
@@ -25,6 +27,7 @@ Draws the map straight from the game, so new areas show up on day one.
 <p><img src="docs/Fixed.png" alt="Quick Map in fixed mode, filling the game view above the chat" width="765"></p>
 
 <br>
+<br>
 
 ## Compatible
 
@@ -32,6 +35,7 @@ Works with native OSRS functions, including the default **Wiki button** to searc
 
 <p><img src="docs/Wiki.png" alt="The Wiki button under the minimap, pressed, and an arrow to Edgeville Dungeon on the map, which says Click to open the wiki" width="765"></p>
 
+<br>
 <br>
 
 ## Feedback
@@ -72,3 +76,5 @@ Its source code is licensed under the [BSD 2-Clause license](LICENSE).
 - The Gradle wrapper has its own [license](gradle/GRADLE-LICENSE.txt) and [notice](gradle/GRADLE-NOTICE.txt).
 
 </details>
+
+<a id="patch-notes"></a>[All patch notes](CHANGELOG.md)
